@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #f1f2f6, #a29bfe);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    text-align: center;
+}
+h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #6c5ce7; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); 
+}
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    background-color: #ffffff; 
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1); 
+}
+
+#taskInput {
+    padding: 12px;
+    width: 250px;
+    font-size: 1.1rem;
+    border: 2px solid #6c5ce7;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s, transform 0.2s;
+}
+
+#taskInput:focus {
+    border-color: #ff6b81; 
+    transform: scale(1.02); 
+}
+
+#addTaskBtn {
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    background-color: #ff6b81; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+#addTaskBtn:hover {
+    background-color: #d94f67; 
+    transform: scale(1.05); 
+}
+
+h3 {
+    font-size: 1.6rem;
+    color: #2d3436;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style-type: none;
+    width: 100%;
+    max-width: 450px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f9fa; 
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+li:hover {
+    background-color: #e1e6ea; 
+    transform: scale(1.02); 
+}
+
+button.delete {
+    padding: 6px 12px;
+    font-size: 1rem;
+    background-color: #e74c3c; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button.delete:hover {
+    background-color: #c0392b; 
+    transform: scale(1.1);
+}
+
